@@ -1,0 +1,40 @@
+# Ejecutables compilados (patrón numérico)
+[0-9][0-9]_*
+![0-9][0-9]_*.asm
+
+# Archivos de símbolos de FASM
+*.fas
+
+# Archivos objeto y binarios
+*.o
+*.obj
+*.bin
+*.exe
+
+# Archivos de depuración
+*.dbg
+*.sym
+
+# Archivos temporales del sistema
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Directorios de build
+build/
+bin/
+obj/
+
+# Archivos de editor/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs y backups
+*.log
+*.bak
+*.backup
+
+.gdb_history
